@@ -1,0 +1,18 @@
+Asume el rol de experto en desarrollo Web y diseño       
+   responsive, produce aplicación web, que consuma los      
+   servicios declarados en el archivo index.ts,
+   contenidos  en el directorio api-backend/src, la
+   definción de la base de datos está en el directorio      
+   backups_bd/incidencias_20260108.sql, se requieren las    
+   funcionalidades para el mantenimiento de tales
+   tablas, la aplicación debe ser web y adaptativa para     
+   dispositivos moviles. Una vez generada, describe
+   procedimiento para su activación y prueba.
+
+
+   Adapta el título de la aplicación para que sea:
+   REGISTRO DE INCIDENCIAS DE CERVECERIA POLAR CENTRO LOGÍSTICO SAN MARTÍN 
+   Asi mismo incluye la imagen intitucional de CERVECERÍA POLAR, así como los colores institucionales de la empresa
+   https://share.google/PUoED1IPSAQYusJM4
+
+   Descarga la imagen del logo de la empresa e incluyelo como activo de la aplicación front end
